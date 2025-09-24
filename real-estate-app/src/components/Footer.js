@@ -1,4 +1,5 @@
 import React from 'react'
+// AjinkyaSasne
 import './Footer.css';
 import Footerlogo from './Images/logo.png';
 import { FaLocationDot, FaEnvelope, FaPhone, FaFacebook, FaTwitter, FaLinkedinIn, FaInstagram } from 'react-icons/fa6';
@@ -107,7 +108,7 @@ function Footer() {
                     </div>
                 </div>
                 <div className='footer-below'>
-                    <div className='footer-below-left'><p>© 2024 Copyrights by AjinkyaSasne. All Rights Reserved</p></div>
+                    <div className='footer-below-left'><p>© 2025 Copyrights by Smart Software Services (I) Pvt. Ltd. All Rights Reserved</p></div>
                     <div className='footer-below-right'><p>Terms & Conditions</p>&nbsp;<p>Privacy Policy</p></div>
                 </div>
             </div>
